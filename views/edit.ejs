@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <title>Edit Your Username</title>
+</head>
+<body>
+    <div class="editPage">
+        <div class="userName">
+            <h2> You are editing username of </h2>
+            <p> <b> <%= user.email %> </b> </p>
+        </div>
+        
+        <form method="post" action="/users/<%= user.id %>?_method=PATCH">
+            <div  class="input-group mb-3">
+                <input type="text" name="username" class="form-control" value = " <%= user.username %> ">
+            </div>
+    
+            <div  class="input-group mb-3">
+                <input type="password"  class="form-control" name="password" placeholder="enter password"> 
+            </div>
+                <button  class="btn btn-success">Edit</button>
+        </form> 
+    </div>
+
+</body>
+</html>

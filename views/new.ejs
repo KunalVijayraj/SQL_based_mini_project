@@ -1,0 +1,44 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New User</title>
+</head>
+<body>
+    <h2>Adding a user</h2>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="newPage">
+        <div class="userName">
+            <h2> Add a User </h2>
+        </div>
+        
+        <form method="post" action="/users">
+            <div class="input-group mb-3">
+                <input type="text" name="username" class="form-control" placeholder="Username">
+            </div>
+
+            <div class="input-group mb-3">
+                <input type="text" name="email" class="form-control" placeholder="email (eg. abc12@gmail.com)">
+            </div>
+    
+            <div class="input-group mb-3">
+                <input type="password"  class="form-control" name="password" placeholder="enter password"> 
+            </div>
+            <button class="btn btn-success">Save</button>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <title>Current Users</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h2>Current Users</h2>
+    <table class="table">
+        <thead>
+            <tr>
+            <th class="colum"> ID </th>
+            <th class="colum"> User Name </th>
+            <th class="colum"> E-mail </th>
+            <th class="colum"></th>
+            </tr>
+        </thead>
+        <tbody>
+            <% for(user of users ) { %>
+                <tr>
+                    <td class="colum"> <%= user.id %> </td>
+                    <td class="colum"> <%= user.username %> </td>
+                    <td class="colum"> <%= user.email %> </td>
+                    <td class="colum edit-delete">
+                        <form method="get" action="/users/<%= user.id %>/edit">    
+                            <button class="btn btn-info">Edit</button>
+                        </form>
+                        <form method="get" action="/users/<%= user.id %>/delete">    
+                            <button class="btn btn-info">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+            <% } %>
+        </tbody>
+    </table>
+    
+</body>
+</html>
